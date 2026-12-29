@@ -1,0 +1,16 @@
+{
+  "_meta": {
+    "name": "Deutsch"
+  },
+  "screen": {},
+  "app": {
+    "name": "Recover-Bildschirmschoner",
+    "summary": "Ein dunkler Bildschirm im Standby, mit wechselndem Muster hinter dem ausgeschalteten Licht gegen eingebrannte Bilder.",
+    "saver_name": "Recover-Bildschirmschoner",
+    "saver_example": "Fürs Auge schwarz, dahinter zufällige Farben",
+    "minutes": "Neues Muster alle (Minuten)",
+    "minutes_hint": "Wie lange ein Muster steht.",
+    "dark": "Hintergrundlicht aus",
+    "dark_hint": "Aus: zeigt das Muster mit der Standby-Helligkeit, zum Ansehen."
+  }
+}

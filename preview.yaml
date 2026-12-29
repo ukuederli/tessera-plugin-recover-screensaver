@@ -1,0 +1,4 @@
+# What tools/preview.py shows. The bench has no backlight: it photographs the pattern that stands behind it.
+savers:
+  - { saver: pattern, name: Pattern }
+  - { saver: pattern, name: Every minute, options: { minutes: 1 } }

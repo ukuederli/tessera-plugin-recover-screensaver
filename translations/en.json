@@ -1,0 +1,16 @@
+{
+  "_meta": {
+    "name": "English"
+  },
+  "screen": {},
+  "app": {
+    "name": "Recover screensaver",
+    "summary": "A dark screen in standby, with a changing pattern behind the switched-off backlight against image retention.",
+    "saver_name": "Recover screensaver",
+    "saver_example": "Black to the eye, random colors behind it",
+    "minutes": "New pattern every (minutes)",
+    "minutes_hint": "How long one pattern stands.",
+    "dark": "Backlight off",
+    "dark_hint": "Off: shows the pattern at the standby brightness, to look at it."
+  }
+}

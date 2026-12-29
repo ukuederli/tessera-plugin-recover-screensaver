@@ -1,0 +1,29 @@
+id: recover_screensaver
+version: 0.1.0
+api: "0.33"                       # a screensaver step that needs neither an entity nor a fetch
+icon: weather-night
+maintainer: ukuederli
+license: MIT
+stage: beta
+topics: [home]
+requires:
+  esphome: 2026.6.2
+# Every board that goes into standby and has a backlight of its own: not the e-paper screens, nor the Waveshare 4.3, 5
+# and 7-inch, which never go dark.
+boards: [cyd, cyd9342, guition, jc8012p4a1, jc8012p4a1v2, jc8012p4a1v3, waveshare4b, waveshare35, jc1060p470,
+         jc1060p470v2, hosyond40, jc3248w535, waveshare7b, sunton8048s070, tab5, jc8048w550ci, wavesharep4,
+         reterminald1001, jc4880p443, crowpanel101, waveshare4v4, sensecapd1, freenovefnk0104s, wt32sc01plus,
+         wavesharep47b, wavesharep47, waveshare101, waveshare101v3, waveshare43c, wt32sc01, wavesharep443]
+flash_kb: 6
+
+savers:
+  - id: pattern
+    name: saver_name
+    icon: weather-night
+    step: own
+    when: always
+    memory: 9000                  # the pattern of a board without PSRAM; the others keep theirs in PSRAM
+    example: saver_example
+    options:
+      - { id: minutes, kind: number, label: minutes, hint: minutes_hint, default: 15, min: 1, max: 240 }
+      - { id: dark, kind: toggle, label: dark, hint: dark_hint, default: true }

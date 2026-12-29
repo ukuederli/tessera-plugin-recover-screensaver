@@ -1,0 +1,4 @@
+# Merged into the screen's own configuration: the plugin, and the two names of the backlight every board has.
+recover_screensaver:
+  output: gpio_backlight_pwm
+  light: back_light
