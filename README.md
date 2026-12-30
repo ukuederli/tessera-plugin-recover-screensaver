@@ -32,7 +32,7 @@ To see that it works, turn **Backlight off** off for a moment: in standby the pa
 
 ## Tested on
 
-Tested on a real screen: Guition 4-inch (480 x 480). The backlight is completely off in standby. A touch wakes the screen at its normal brightness.
+In Tessera's preview bench as a Guition 4-inch, a CYD 2.8-inch and a Guition 10.1-inch. The bench has no backlight.
 
 ## Problems
 
